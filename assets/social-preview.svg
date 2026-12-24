@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="The Archive — Personal Link Library">
+  <rect width="1280" height="640" fill="#f2ebe0"/>
+
+  <rect x="28" y="28" width="1224" height="584" fill="none" stroke="#8a7a5c" stroke-width="3"/>
+  <rect x="42" y="42" width="1196" height="556" fill="none" stroke="#c4b8a0" stroke-width="1.5"/>
+
+  <g fill="#8a6d3b">
+    <polygon points="42,42 51,33 60,42 51,51"/>
+    <polygon points="1238,42 1229,33 1220,42 1229,51"/>
+    <polygon points="42,598 51,589 60,598 51,607"/>
+    <polygon points="1238,598 1229,589 1220,598 1229,607"/>
+  </g>
+
+  <line x1="430" y1="205" x2="620" y2="205" stroke="#c4b8a0" stroke-width="1.5"/>
+  <line x1="660" y1="205" x2="850" y2="205" stroke="#c4b8a0" stroke-width="1.5"/>
+  <polygon points="640,197 648,205 640,213 632,205" fill="#8a6d3b"/>
+
+  <text x="640" y="325" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="600" letter-spacing="12" fill="#2a2118">THE ARCHIVE</text>
+  <text x="640" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#6b5d4a">A private library of links, organized by category</text>
+
+  <line x1="360" y1="425" x2="920" y2="425" stroke="#c4b8a0" stroke-width="1"/>
+  <text x="640" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="4" fill="#8a6d3b">GOOGLE SIGN-IN  ·  CLOUD FIRESTORE  ·  INSTALLABLE PWA</text>
+</svg>
