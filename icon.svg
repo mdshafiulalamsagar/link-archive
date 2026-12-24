@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Parchment background -->
+  <rect width="512" height="512" fill="#f2ebe0"/>
+
+  <!-- Double classic border -->
+  <rect x="28" y="28" width="456" height="456" fill="none" stroke="#8a7a5c" stroke-width="3"/>
+  <rect x="42" y="42" width="428" height="428" fill="none" stroke="#c4b8a0" stroke-width="1.5"/>
+
+  <!-- Corner ornaments (small diamonds) -->
+  <g fill="#8a6d3b">
+    <polygon points="42,42 50,34 58,42 50,50"/>
+    <polygon points="454,42 462,34 470,42 462,50"/>
+    <polygon points="42,470 50,462 58,470 50,478"/>
+    <polygon points="454,470 462,462 470,470 462,478"/>
+  </g>
+
+  <!-- Quill / feather motif, centered -->
+  <g transform="translate(256,256)">
+    <!-- Feather body: classic curved plume -->
+    <path d="M -110,110
+             C -110,110 -95,40 -70,-10
+             C -45,-60 0,-110 70,-130
+             C 90,-136 105,-130 110,-120
+             C 115,-110 110,-95 100,-80
+             C 70,-40 20,20 -30,70
+             C -60,100 -100,118 -110,110 Z"
+          fill="none" stroke="#2a2118" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- Quill shaft -->
+    <path d="M -110,110 L 95,-115"
+          fill="none" stroke="#2a2118" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Inner barb detail lines -->
+    <path d="M -60,60 C -40,20 -10,-10 20,-30" fill="none" stroke="#2a2118" stroke-width="3" stroke-linecap="round"/>
+    <path d="M -20,80 C 0,40 30,10 60,-10" fill="none" stroke="#2a2118" stroke-width="3" stroke-linecap="round"/>
+    <path d="M -80,80 C -70,60 -60,40 -50,25" fill="none" stroke="#2a2118" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
